@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Date & Time Example</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 100px;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      border-radius: 8px;
+      border: none;
+      background-color: #007BFF;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    #dateTime {
+      margin-top: 20px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h1>Show Today's Date and Time</h1>
+  <button onclick="showDateTime()">Click Me</button>
+  <div id="dateTime"></div>
+
+  <script>
+    function showDateTime() {
+      const now = new Date();
+      document.getElementById("dateTime").innerHTML = now.toString();
+    }
+  </script>
+</body>
+</html>
